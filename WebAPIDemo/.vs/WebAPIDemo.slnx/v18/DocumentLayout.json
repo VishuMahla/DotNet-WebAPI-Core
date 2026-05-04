@@ -1,0 +1,140 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\vishal.mahla\\OneDrive - Acuvate Software Private Limited\\Training\\API\\WebAPIDemo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DD25868F-BB43-ECE5-C189-4014C6857DD7}|WebAPIDemo\\WebAPIDemo.csproj|c:\\users\\vishal.mahla\\onedrive - acuvate software private limited\\training\\api\\webapidemo\\webapidemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD25868F-BB43-ECE5-C189-4014C6857DD7}|WebAPIDemo\\WebAPIDemo.csproj|solutionrelative:webapidemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD25868F-BB43-ECE5-C189-4014C6857DD7}|WebAPIDemo\\WebAPIDemo.csproj|c:\\users\\vishal.mahla\\onedrive - acuvate software private limited\\training\\api\\webapidemo\\webapidemo\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD25868F-BB43-ECE5-C189-4014C6857DD7}|WebAPIDemo\\WebAPIDemo.csproj|solutionrelative:webapidemo\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD25868F-BB43-ECE5-C189-4014C6857DD7}|WebAPIDemo\\WebAPIDemo.csproj|c:\\users\\vishal.mahla\\onedrive - acuvate software private limited\\training\\api\\webapidemo\\webapidemo\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{DD25868F-BB43-ECE5-C189-4014C6857DD7}|WebAPIDemo\\WebAPIDemo.csproj|solutionrelative:webapidemo\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD25868F-BB43-ECE5-C189-4014C6857DD7}|WebAPIDemo\\WebAPIDemo.csproj|c:\\users\\vishal.mahla\\onedrive - acuvate software private limited\\training\\api\\webapidemo\\webapidemo\\webapidemo.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{DD25868F-BB43-ECE5-C189-4014C6857DD7}|WebAPIDemo\\WebAPIDemo.csproj|solutionrelative:webapidemo\\webapidemo.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD25868F-BB43-ECE5-C189-4014C6857DD7}|WebAPIDemo\\WebAPIDemo.csproj|c:\\users\\vishal.mahla\\onedrive - acuvate software private limited\\training\\api\\webapidemo\\webapidemo\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD25868F-BB43-ECE5-C189-4014C6857DD7}|WebAPIDemo\\WebAPIDemo.csproj|solutionrelative:webapidemo\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD25868F-BB43-ECE5-C189-4014C6857DD7}|WebAPIDemo\\WebAPIDemo.csproj|c:\\users\\vishal.mahla\\onedrive - acuvate software private limited\\training\\api\\webapidemo\\webapidemo\\webapidemo.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{DD25868F-BB43-ECE5-C189-4014C6857DD7}|WebAPIDemo\\WebAPIDemo.csproj|solutionrelative:webapidemo\\webapidemo.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD25868F-BB43-ECE5-C189-4014C6857DD7}|WebAPIDemo\\WebAPIDemo.csproj|c:\\users\\vishal.mahla\\onedrive - acuvate software private limited\\training\\api\\webapidemo\\webapidemo\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{DD25868F-BB43-ECE5-C189-4014C6857DD7}|WebAPIDemo\\WebAPIDemo.csproj|solutionrelative:webapidemo\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\vishal.mahla\\OneDrive - Acuvate Software Private Limited\\Training\\API\\WebAPIDemo\\WebAPIDemo\\Program.cs",
+              "RelativeDocumentMoniker": "WebAPIDemo\\Program.cs",
+              "ToolTip": "C:\\Users\\vishal.mahla\\OneDrive - Acuvate Software Private Limited\\Training\\API\\WebAPIDemo\\WebAPIDemo\\Program.cs",
+              "RelativeToolTip": "WebAPIDemo\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T11:28:48.005Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "WebAPIDemo.http",
+              "DocumentMoniker": "C:\\Users\\vishal.mahla\\OneDrive - Acuvate Software Private Limited\\Training\\API\\WebAPIDemo\\WebAPIDemo\\WebAPIDemo.http",
+              "RelativeDocumentMoniker": "WebAPIDemo\\WebAPIDemo.http",
+              "ToolTip": "C:\\Users\\vishal.mahla\\OneDrive - Acuvate Software Private Limited\\Training\\API\\WebAPIDemo\\WebAPIDemo\\WebAPIDemo.http",
+              "RelativeToolTip": "WebAPIDemo\\WebAPIDemo.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-04-30T12:39:09.354Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\vishal.mahla\\OneDrive - Acuvate Software Private Limited\\Training\\API\\WebAPIDemo\\WebAPIDemo\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "WebAPIDemo\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\vishal.mahla\\OneDrive - Acuvate Software Private Limited\\Training\\API\\WebAPIDemo\\WebAPIDemo\\appsettings.Development.json",
+              "RelativeToolTip": "WebAPIDemo\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-30T12:39:05.874Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\Users\\vishal.mahla\\OneDrive - Acuvate Software Private Limited\\Training\\API\\WebAPIDemo\\WebAPIDemo\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "WebAPIDemo\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\Users\\vishal.mahla\\OneDrive - Acuvate Software Private Limited\\Training\\API\\WebAPIDemo\\WebAPIDemo\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "WebAPIDemo\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T12:37:01.176Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\vishal.mahla\\OneDrive - Acuvate Software Private Limited\\Training\\API\\WebAPIDemo\\WebAPIDemo\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "WebAPIDemo\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\vishal.mahla\\OneDrive - Acuvate Software Private Limited\\Training\\API\\WebAPIDemo\\WebAPIDemo\\Properties\\launchSettings.json",
+              "RelativeToolTip": "WebAPIDemo\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-30T12:36:57.024Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "WebAPIDemo",
+              "DocumentMoniker": "C:\\Users\\vishal.mahla\\OneDrive - Acuvate Software Private Limited\\Training\\API\\WebAPIDemo\\WebAPIDemo\\WebAPIDemo.csproj",
+              "RelativeDocumentMoniker": "WebAPIDemo\\WebAPIDemo.csproj",
+              "ToolTip": "C:\\Users\\vishal.mahla\\OneDrive - Acuvate Software Private Limited\\Training\\API\\WebAPIDemo\\WebAPIDemo\\WebAPIDemo.csproj",
+              "RelativeToolTip": "WebAPIDemo\\WebAPIDemo.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-30T12:36:53.941Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "C:\\Users\\vishal.mahla\\OneDrive - Acuvate Software Private Limited\\Training\\API\\WebAPIDemo\\WebAPIDemo\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "WebAPIDemo\\WeatherForecast.cs",
+              "ToolTip": "C:\\Users\\vishal.mahla\\OneDrive - Acuvate Software Private Limited\\Training\\API\\WebAPIDemo\\WebAPIDemo\\WeatherForecast.cs",
+              "RelativeToolTip": "WebAPIDemo\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T12:34:11.238Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
