@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\vishal.mahla\\OneDrive - Acuvate Software Private Limited\\Training\\API\\swap 2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{00E59EE1-6BF6-478D-BFB5-446CE0752BF2}|swap 2\\swap 2.csproj|c:\\users\\vishal.mahla\\onedrive - acuvate software private limited\\training\\api\\swap 2\\swap 2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00E59EE1-6BF6-478D-BFB5-446CE0752BF2}|swap 2\\swap 2.csproj|solutionrelative:swap 2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\vishal.mahla\\OneDrive - Acuvate Software Private Limited\\Training\\API\\swap 2\\swap 2\\Program.cs",
+              "RelativeDocumentMoniker": "swap 2\\Program.cs",
+              "ToolTip": "C:\\Users\\vishal.mahla\\OneDrive - Acuvate Software Private Limited\\Training\\API\\swap 2\\swap 2\\Program.cs",
+              "RelativeToolTip": "swap 2\\Program.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAADwvxkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T14:01:48.822Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

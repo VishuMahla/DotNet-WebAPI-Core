@@ -1,0 +1,124 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\vishal.mahla\\OneDrive - Acuvate Software Private Limited\\Training\\API\\DependencyInjection\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5C11CBC3-7CD2-C0CE-516D-4CA9B8BEADAC}|DependencyInjection\\DependencyInjection.csproj|c:\\users\\vishal.mahla\\onedrive - acuvate software private limited\\training\\api\\dependencyinjection\\dependencyinjection\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C11CBC3-7CD2-C0CE-516D-4CA9B8BEADAC}|DependencyInjection\\DependencyInjection.csproj|solutionrelative:dependencyinjection\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C11CBC3-7CD2-C0CE-516D-4CA9B8BEADAC}|DependencyInjection\\DependencyInjection.csproj|c:\\users\\vishal.mahla\\onedrive - acuvate software private limited\\training\\api\\dependencyinjection\\dependencyinjection\\services\\festival.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C11CBC3-7CD2-C0CE-516D-4CA9B8BEADAC}|DependencyInjection\\DependencyInjection.csproj|solutionrelative:dependencyinjection\\services\\festival.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C11CBC3-7CD2-C0CE-516D-4CA9B8BEADAC}|DependencyInjection\\DependencyInjection.csproj|c:\\users\\vishal.mahla\\onedrive - acuvate software private limited\\training\\api\\dependencyinjection\\dependencyinjection\\controllers\\discountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C11CBC3-7CD2-C0CE-516D-4CA9B8BEADAC}|DependencyInjection\\DependencyInjection.csproj|solutionrelative:dependencyinjection\\controllers\\discountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C11CBC3-7CD2-C0CE-516D-4CA9B8BEADAC}|DependencyInjection\\DependencyInjection.csproj|c:\\users\\vishal.mahla\\onedrive - acuvate software private limited\\training\\api\\dependencyinjection\\dependencyinjection\\services\\weekend.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C11CBC3-7CD2-C0CE-516D-4CA9B8BEADAC}|DependencyInjection\\DependencyInjection.csproj|solutionrelative:dependencyinjection\\services\\weekend.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C11CBC3-7CD2-C0CE-516D-4CA9B8BEADAC}|DependencyInjection\\DependencyInjection.csproj|c:\\users\\vishal.mahla\\onedrive - acuvate software private limited\\training\\api\\dependencyinjection\\dependencyinjection\\services\\idiscount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C11CBC3-7CD2-C0CE-516D-4CA9B8BEADAC}|DependencyInjection\\DependencyInjection.csproj|solutionrelative:dependencyinjection\\services\\idiscount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C11CBC3-7CD2-C0CE-516D-4CA9B8BEADAC}|DependencyInjection\\DependencyInjection.csproj|c:\\users\\vishal.mahla\\onedrive - acuvate software private limited\\training\\api\\dependencyinjection\\dependencyinjection\\services\\weekdays.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C11CBC3-7CD2-C0CE-516D-4CA9B8BEADAC}|DependencyInjection\\DependencyInjection.csproj|solutionrelative:dependencyinjection\\services\\weekdays.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\vishal.mahla\\OneDrive - Acuvate Software Private Limited\\Training\\API\\DependencyInjection\\DependencyInjection\\Program.cs",
+              "RelativeDocumentMoniker": "DependencyInjection\\Program.cs",
+              "ToolTip": "C:\\Users\\vishal.mahla\\OneDrive - Acuvate Software Private Limited\\Training\\API\\DependencyInjection\\DependencyInjection\\Program.cs*",
+              "RelativeToolTip": "DependencyInjection\\Program.cs*",
+              "ViewState": "AgIAAAQAAAAAAAAAAADwvwkAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T05:57:21.716Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DiscountController.cs",
+              "DocumentMoniker": "C:\\Users\\vishal.mahla\\OneDrive - Acuvate Software Private Limited\\Training\\API\\DependencyInjection\\DependencyInjection\\Controllers\\DiscountController.cs",
+              "RelativeDocumentMoniker": "DependencyInjection\\Controllers\\DiscountController.cs",
+              "ToolTip": "C:\\Users\\vishal.mahla\\OneDrive - Acuvate Software Private Limited\\Training\\API\\DependencyInjection\\DependencyInjection\\Controllers\\DiscountController.cs",
+              "RelativeToolTip": "DependencyInjection\\Controllers\\DiscountController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwBgAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T05:17:33.552Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Festival.cs",
+              "DocumentMoniker": "C:\\Users\\vishal.mahla\\OneDrive - Acuvate Software Private Limited\\Training\\API\\DependencyInjection\\DependencyInjection\\Services\\Festival.cs",
+              "RelativeDocumentMoniker": "DependencyInjection\\Services\\Festival.cs",
+              "ToolTip": "C:\\Users\\vishal.mahla\\OneDrive - Acuvate Software Private Limited\\Training\\API\\DependencyInjection\\DependencyInjection\\Services\\Festival.cs",
+              "RelativeToolTip": "DependencyInjection\\Services\\Festival.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwAsAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T05:16:05.221Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "WeekEnd.cs",
+              "DocumentMoniker": "C:\\Users\\vishal.mahla\\OneDrive - Acuvate Software Private Limited\\Training\\API\\DependencyInjection\\DependencyInjection\\Services\\WeekEnd.cs",
+              "RelativeDocumentMoniker": "DependencyInjection\\Services\\WeekEnd.cs",
+              "ToolTip": "C:\\Users\\vishal.mahla\\OneDrive - Acuvate Software Private Limited\\Training\\API\\DependencyInjection\\DependencyInjection\\Services\\WeekEnd.cs",
+              "RelativeToolTip": "DependencyInjection\\Services\\WeekEnd.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T05:14:42.135Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "WeekDays.cs",
+              "DocumentMoniker": "C:\\Users\\vishal.mahla\\OneDrive - Acuvate Software Private Limited\\Training\\API\\DependencyInjection\\DependencyInjection\\Services\\WeekDays.cs",
+              "RelativeDocumentMoniker": "DependencyInjection\\Services\\WeekDays.cs",
+              "ToolTip": "C:\\Users\\vishal.mahla\\OneDrive - Acuvate Software Private Limited\\Training\\API\\DependencyInjection\\DependencyInjection\\Services\\WeekDays.cs",
+              "RelativeToolTip": "DependencyInjection\\Services\\WeekDays.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAkAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T05:12:26.143Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IDiscount.cs",
+              "DocumentMoniker": "C:\\Users\\vishal.mahla\\OneDrive - Acuvate Software Private Limited\\Training\\API\\DependencyInjection\\DependencyInjection\\Services\\IDiscount.cs",
+              "RelativeDocumentMoniker": "DependencyInjection\\Services\\IDiscount.cs",
+              "ToolTip": "C:\\Users\\vishal.mahla\\OneDrive - Acuvate Software Private Limited\\Training\\API\\DependencyInjection\\DependencyInjection\\Services\\IDiscount.cs",
+              "RelativeToolTip": "DependencyInjection\\Services\\IDiscount.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T05:11:42.679Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

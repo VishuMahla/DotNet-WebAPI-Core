@@ -1,0 +1,7 @@
+C:\Users\vishal.mahla\OneDrive - Acuvate Software Private Limited\Training\API\swap 2\swap 2\bin\Debug\swap 2.exe.config
+C:\Users\vishal.mahla\OneDrive - Acuvate Software Private Limited\Training\API\swap 2\swap 2\bin\Debug\swap 2.exe
+C:\Users\vishal.mahla\OneDrive - Acuvate Software Private Limited\Training\API\swap 2\swap 2\bin\Debug\swap 2.pdb
+C:\Users\vishal.mahla\OneDrive - Acuvate Software Private Limited\Training\API\swap 2\swap 2\obj\Debug\swap 2.csproj.AssemblyReference.cache
+C:\Users\vishal.mahla\OneDrive - Acuvate Software Private Limited\Training\API\swap 2\swap 2\obj\Debug\swap 2.csproj.CoreCompileInputs.cache
+C:\Users\vishal.mahla\OneDrive - Acuvate Software Private Limited\Training\API\swap 2\swap 2\obj\Debug\swap 2.exe
+C:\Users\vishal.mahla\OneDrive - Acuvate Software Private Limited\Training\API\swap 2\swap 2\obj\Debug\swap 2.pdb

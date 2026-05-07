@@ -1,0 +1,7 @@
+C:\Users\vishal.mahla\OneDrive - Acuvate Software Private Limited\Training\API\ConnectingWithDb\ConnectingWithDb\bin\Debug\ConnectingWithDb.exe.config
+C:\Users\vishal.mahla\OneDrive - Acuvate Software Private Limited\Training\API\ConnectingWithDb\ConnectingWithDb\bin\Debug\ConnectingWithDb.exe
+C:\Users\vishal.mahla\OneDrive - Acuvate Software Private Limited\Training\API\ConnectingWithDb\ConnectingWithDb\bin\Debug\ConnectingWithDb.pdb
+C:\Users\vishal.mahla\OneDrive - Acuvate Software Private Limited\Training\API\ConnectingWithDb\ConnectingWithDb\obj\Debug\ConnectingWithDb.csproj.AssemblyReference.cache
+C:\Users\vishal.mahla\OneDrive - Acuvate Software Private Limited\Training\API\ConnectingWithDb\ConnectingWithDb\obj\Debug\ConnectingWithDb.csproj.CoreCompileInputs.cache
+C:\Users\vishal.mahla\OneDrive - Acuvate Software Private Limited\Training\API\ConnectingWithDb\ConnectingWithDb\obj\Debug\ConnectingWithDb.exe
+C:\Users\vishal.mahla\OneDrive - Acuvate Software Private Limited\Training\API\ConnectingWithDb\ConnectingWithDb\obj\Debug\ConnectingWithDb.pdb
